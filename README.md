@@ -100,4 +100,6 @@ In 2026 I restored the project with AI assistance. I replaced the legacy imagery
 
 I drew inspiration from Jonas Schmedtmann's [Omnifood course project](https://github.com/jonasschmedtmann/html-css-course#q9-i-want-to-put-these-projects-in-my-portfolio-is-that-allowed). His FAQ permits self-built course projects in portfolios. The front end retains adapted course-era layout and styling. Bootstrap CSS, Bootstrap Icons, Normalize.css, Responsive Grid System, and Lato retain their respective credits and terms. See [Third-party notices](THIRD_PARTY_NOTICES.md).
 
+While the visual design draws inspiration from Omnifood, the Django backend, database architecture, user authentication, order management, feedback system, and administrative functionality were independently designed and implemented by me.
+
 The replacement imagery and fictional portraits were generated for the 2026 restoration. I do not claim ownership of third-party code, artwork, marks, or the places depicted. No blanket open-source license is asserted for the mixed-origin project.
